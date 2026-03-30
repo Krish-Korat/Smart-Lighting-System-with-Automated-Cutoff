@@ -3,6 +3,8 @@
 ## 📖 Overview
 The **Smart Lighting System** is an IoT-based solution designed to maximize energy efficiency in smart homes and workplaces. It addresses the problem of electricity wastage by automating lighting based on real-time environmental data.
 
+For detailed explanation and complete project understanding, make sure to check the Project Report PDF, as it contains all the necessary information regarding the development and working of this project.
+
 The system operates on a dual-mode logic:
 1.  **Automatic Mode:** Uses **PIR Motion Sensors** and **LDR (Light Dependent Resistors)** to turn lights ON only when human presence is detected *and* the room is dark.
 2.  **Manual Mode:** Allows the user to override automation and control lights remotely via the **Blynk IoT Mobile App**.
